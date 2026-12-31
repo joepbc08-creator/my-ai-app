@@ -75,7 +75,7 @@ function draw(problem) {
   const area = $("messages");
   area.replaceChildren(...messages.map(bubble));
   if (!messages.length) area.append(note("Ask anything, or start with “draft:” and a topic to write a post."));
-  if (waiting()) area.append(note("Working on it. This usually takes about 2 minutes, and you can close the app."));
+  if (waiting()) area.append(note("Working on it. This usually takes 1 to 2 minutes, and you can close the app."));
   else if (last && last.mine) area.append(note("No answer yet. The repository's Actions tab on GitHub shows why."));
   if (problem) area.append(note(problem));
   $("draft-actions").hidden = draftIn(last) === null;
