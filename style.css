@@ -30,6 +30,7 @@ header h1{flex:1;font-size:17px;margin:0;text-align:center;white-space:nowrap;ov
 #draft-actions{display:flex;gap:8px;padding:4px 12px}
 #draft-actions button{flex:1}
 #compose{display:flex;gap:8px;align-items:flex-end;padding:8px 12px}
+#send{flex:none}
 #text{resize:none;max-height:35dvh}
 dialog{width:min(92vw,440px);border:0;border-radius:20px;padding:20px;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:#0008}
